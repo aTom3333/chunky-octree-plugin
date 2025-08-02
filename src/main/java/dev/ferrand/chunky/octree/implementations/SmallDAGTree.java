@@ -381,7 +381,7 @@ public class SmallDAGTree implements Octree.OctreeImplementation {
 
       @Override
       public String getDescription() {
-        return "Use 16 bits representation nistead of 32 bits for most of the nodes and deduplicate subtrees to save memory.";
+        return "Use 16 bits representation instead of 32 bits for most of the nodes and deduplicate subtrees to save memory.";
       }
     });
   }
